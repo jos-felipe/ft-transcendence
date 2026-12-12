@@ -27,7 +27,7 @@ function validateData(data, type) {
 }
 
 /*
-	Manages the recieved messages
+	Manages the received messages
 		* Connect players and lobby
 		* Manage Lobby requests
 		* Calls Match state updates
